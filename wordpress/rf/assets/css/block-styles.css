@@ -419,7 +419,9 @@ footer .wp-block-social-links .wp-block-social-link.wp-social-link:focus-within 
 
 .wp-block-table table :is(th, td) {
   text-align: left;
-  padding: 0.7rem 1rem;
+  vertical-align: top;
+  line-height: 1.5;
+  padding: 0.7rem 0.9rem;
   border: 0;
   border-bottom: 1px solid var(--rf-rule);
 }
@@ -433,6 +435,19 @@ footer .wp-block-social-links .wp-block-social-link.wp-social-link:focus-within 
 
 .wp-block-table table td {
   color: var(--rf-ink-muted);
+}
+
+.wp-block-table table td strong {
+  color: var(--rf-ink);
+}
+
+.wp-block-table table a {
+  overflow-wrap: break-word;
+}
+
+.wp-block-table table code {
+  font-size: 0.9em;
+  padding: 0.08em 0.3em;
 }
 
 .wp-block-table table tr:last-child td {
